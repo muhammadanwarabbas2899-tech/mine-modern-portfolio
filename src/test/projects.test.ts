@@ -23,7 +23,7 @@ describe('project data', () => {
     const school = getProject('dawn-public-school');
     expect(sixora?.links.map((l) => l.href)).toContain('https://portfolio.sixoratechnologies.wuaze.com/');
     expect(sixora?.links.map((l) => l.href)).toContain(
-      'https://github.com/muhammadanwarabbas-tech/team-portfolio',
+      'https://github.com/muhammadanwarabbas2899-tech/team-portfolio',
     );
     expect(school?.links[0].href).toBe('https://dawn-public-school.pages.dev/');
   });

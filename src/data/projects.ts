@@ -42,7 +42,7 @@ export const projects: Project[] = [
     technologies: ['React', 'TypeScript', 'Web development', 'Application development'],
     links: [
       { label: 'Website', href: 'https://portfolio.sixoratechnologies.wuaze.com/' },
-      { label: 'GitHub', href: 'https://github.com/muhammadanwarabbas-tech/team-portfolio' },
+      { label: 'GitHub', href: 'https://github.com/muhammadanwarabbas2899-tech/team-portfolio' },
     ],
     accent: 'crimson',
     credit: 'Founder & CEO — Anwar Abbas',

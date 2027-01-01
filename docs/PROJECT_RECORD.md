@@ -48,3 +48,7 @@ Node syntax check on `functions/api/contact.js` → ok.
 - Contact delivery provider credentials (`CONTACT_PROVIDER`, `RESEND_API_KEY`, `CONTACT_FROM`).
 - Real project screenshots, if and when Anwar captures them — artwork is currently labelled concept illustration.
 - Live browser verification (rendering, WebGL, animation) was not run in this sandbox; verification is limited to type check, build, and unit/component tests in jsdom.
+
+## Post-push verification
+- Live links checked with HTTP status: Sixora site 200, Dawn Public School 200.
+- The Sixora GitHub URL given in the brief (`muhammadanwarabbas-tech/team-portfolio`) returned 404; the repo exists at `muhammadanwarabbas2899-tech/team-portfolio` (private). Case study link corrected and the test updated.
