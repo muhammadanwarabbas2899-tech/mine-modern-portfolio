@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#08080A"/>
+  <g stroke="#F4F1EA" stroke-opacity="0.18" fill="none">
+    <rect x="60" y="250" width="70" height="330"/>
+    <rect x="200" y="120" width="54" height="460"/>
+  </g>
+  <rect x="820" y="260" width="62" height="320" fill="#C81E29" opacity="0.85"/>
+  <rect x="930" y="180" width="48" height="400" fill="none" stroke="#F4F1EA" stroke-opacity="0.25"/>
+  <text x="60" y="140" font-family="Georgia, serif" font-size="34" fill="#8A8A93" letter-spacing="6">ANWAR ABBAS</text>
+  <text x="60" y="470" font-family="Georgia, serif" font-size="76" font-weight="bold" fill="#F4F1EA">Building Digital Experiences</text>
+  <text x="60" y="560" font-family="Georgia, serif" font-size="76" font-weight="bold" fill="#F4F1EA">That Move Ideas Forward.</text>
+</svg>

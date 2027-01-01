@@ -1,0 +1,97 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --ink-950: #08080a;
+    --ink-900: #0e0e11;
+    --ink-800: #15151a;
+    --ink-700: #1e1e24;
+    --bone: #f4f1ea;
+    --ash: #8a8a93;
+    --crimson: #c81e29;
+    color-scheme: dark;
+  }
+
+  * {
+    @apply border-ink-700;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-ink-950 text-bone font-sans antialiased;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    @apply bg-crimson text-bone;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-crimson-soft ring-offset-2 ring-offset-ink-950;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-display;
+    text-wrap: balance;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-[1600px] px-5 xs:px-6 md:px-10 lg:px-16;
+  }
+
+  .eyebrow {
+    @apply font-mono text-[11px] uppercase tracking-[0.28em] text-ash;
+  }
+
+  .display-xl {
+    @apply font-display font-bold leading-[0.92] tracking-tightest;
+    font-size: clamp(2.75rem, 8.5vw, 8rem);
+  }
+
+  .display-lg {
+    @apply font-display font-bold leading-[0.95] tracking-tightest;
+    font-size: clamp(2.25rem, 6vw, 5.5rem);
+  }
+
+  .display-md {
+    @apply font-display font-bold leading-[1.02] tracking-tight;
+    font-size: clamp(1.75rem, 3.4vw, 3rem);
+  }
+
+  .rule {
+    @apply h-px w-full bg-ink-700;
+  }
+
+  .link-underline {
+    @apply relative inline-block after:absolute after:bottom-[-2px] after:left-0 after:h-px after:w-0 after:bg-crimson after:transition-[width] after:duration-300 hover:after:w-full;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
