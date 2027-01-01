@@ -2,6 +2,7 @@ import { defineConfig } from 'vitest/config';
 import react from '@vitejs/plugin-react';
 
 export default defineConfig({
+  base: process.env.NODE_ENV === 'production' ? '/mine-modern-portfolio/' : '/',
   plugins: [react()],
   build: {
     target: 'es2022',

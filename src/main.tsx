@@ -9,7 +9,7 @@ if (!container) throw new Error('Root element #root was not found in index.html'
 
 createRoot(container).render(
   <StrictMode>
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <App />
     </BrowserRouter>
   </StrictMode>,

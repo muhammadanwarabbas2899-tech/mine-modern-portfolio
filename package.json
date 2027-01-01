@@ -6,7 +6,8 @@
   "description": "Anwar Abbas — personal portfolio. An original editorial portfolio built with React, TypeScript, Vite, Three.js and Framer Motion.",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "tsc -b && vite build && npm run postbuild-pages",
+    "postbuild-pages": "node scripts/postbuild-pages.mjs",
     "preview": "vite preview",
     "type-check": "tsc --noEmit",
     "test": "vitest run",

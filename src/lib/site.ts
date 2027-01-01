@@ -1,4 +1,4 @@
-export const SITE_URL = 'https://anwarabbas.dev';
+export const SITE_URL = 'https://muhammadanwarabbas2899-tech.github.io/mine-modern-portfolio';
 export const SITE_NAME = 'Anwar Abbas';
 export const OG_IMAGE = `${SITE_URL}/og.svg`;
 
